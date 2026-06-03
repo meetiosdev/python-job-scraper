@@ -1,0 +1,10 @@
+Senior iOS/SwiftUI Engineer
+
+Build advanced applications in Swift and SwiftUI
+Review code from other developers and provide feedback
+Assist with mentoring and training junior developers
+Collaborate with cross-functional teams to define, design, and ship new features
+Integrate with existing APIs and data sources
+Unit-test code for usability, reliability, and robustness
+Fix bugs and improve application performance
+Interact directly with client teams to determine

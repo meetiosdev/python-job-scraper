@@ -1,0 +1,52 @@
+{
+    "company": "Martiancraft",
+    "job_id": "job_20260603_senior-ios-swiftui-engineer",
+    "title": "Senior iOS/SwiftUI Engineer",
+    "location": "remote work opportunity",
+    "responsibilities": [
+        "Build advanced applications in Swift and SwiftUI",
+        "Review code from other developers and provide feedback",
+        "Assist with mentoring and training junior developers",
+        "Collaborate with cross-functional teams to define, design, and ship new features",
+        "Integrate with existing APIs and data sources",
+        "Unit-test code for usability, reliability, and robustness",
+        "Fix bugs and improve application performance",
+        "Interact directly with client teams to determine"
+    ],
+    "requirements": [
+        "At least 5 years of software development experience on Apple platforms",
+        "Able to quickly become familiar with large, complex code bases",
+        "Highly skilled in Swift and SwiftUI",
+        "Small development team leadership",
+        "Strong experience with Core Data",
+        "Experienced with Git",
+        "Familiar with GitHub Enterprise and GitHub Actions",
+        "Past experience working remotely",
+        "Excellent proactive verbal and written communication skills",
+        "Able to collaborate effectively with teams",
+        "Able to deliver high quality work under tight deadlines",
+        "Ability to travel (all expenses paid) every 8-12 weeks for meetings and onsite work"
+    ],
+    "skills": [
+        "swift",
+        "swiftui",
+        "git",
+        "api",
+        "core data"
+    ],
+    "keywords": [
+        "swift",
+        "swiftui",
+        "git",
+        "api",
+        "core data"
+    ],
+    "employment_type": "Full-Time",
+    "seniority": "Senior",
+    "mission_statement": "Delivering high-quality mobile solutions at Martiancraft",
+    "exciting_aspect": "Working on cutting-edge iOS applications using modern Swift technologies.",
+    "emphasis": "This role emphasizes strong mobile architecture, clean code practices, and collaboration.",
+    "source_url": "https://martiancraft.com/careers/sr-ios-engineer.html",
+    "company_dir": "MARTIANCRAFT",
+    "job_id_file": "job_20260603_senior-ios-swiftui-engineer"
+}
